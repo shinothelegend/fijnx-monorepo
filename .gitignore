@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment / secrets — NEVER commit these
+.env
+.env.local
+.env.*.local
+contracts/.env
+
+# Next.js
+.next/
+out/
+
+# Hardhat
+contracts/cache/
+contracts/artifacts/
+contracts/typechain-types/
+contracts/ignition/deployments/
+
+# Deployment outputs (regenerated after deploy)
+contracts/deployments/polygonAmoy.json
+
+# Build
+dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Lock files (keep package-lock.json, skip yarn.lock duplicates)
+yarn.lock

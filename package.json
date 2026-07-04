@@ -1,0 +1,12 @@
+{
+  "name": "fijnx-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "contracts:compile": "cd contracts && npx hardhat compile",
+    "contracts:test": "cd contracts && npx hardhat test",
+    "contracts:deploy:amoy": "cd contracts && npx hardhat ignition deploy ./ignition/modules/FijnX.ts --network polygonAmoy",
+    "app:dev": "cd app && npm run dev",
+    "app:build": "cd app && npm run build"
+  }
+}
